@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="CreateAssignment_suit">
+  <test name="CreateAssignmentHappyTest">
+    <classes>
+      <class name="tests.CreateAssignmentHappyScenario"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+
+ 
